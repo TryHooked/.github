@@ -1,5 +1,5 @@
 <!-- PROJECT LOGO -->
-![Hooked AI](<LinkedIn Cover.jpg>)
+[![LinkedIn Cover](https://github.com/user-attachments/assets/4b21ea05-55c8-41f2-8749-b82c1cb69f26)](https://tryhooked.ai)
 <p align="center">
   <h3 align="center">Hooked AI</h3>
 
